@@ -1,0 +1,1 @@
+{"description":"One Egg, One Legendary Breakfast — make.fun entry: one sunny-side-up egg stretched into a legendary breakfast plate","engines":{"node":">=22"},"license":"MIT","name":"one-egg-legendary-breakfast-01","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
